@@ -1,0 +1,7 @@
+interface:
+  display_name: "情感写作 · 写作知识库"
+  short_description: "从开场、人物动机与对白入手，写清爱情、亲情、友情与个人成长"
+  default_prompt: "用 $emotion-writing 改这段开场，保留人物的语气，让初次阅读的人能跟上这场戏。"
+
+policy:
+  allow_implicit_invocation: true

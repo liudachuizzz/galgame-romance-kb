@@ -220,11 +220,11 @@ class KnowledgeBase(unittest.TestCase):
 
         walk("start")
         self.assertEqual(reached, set(pages))
-        self.assertEqual(endings, {"挤一挤", "六秒钟", "不许悔棋", "留一口"})
+        self.assertEqual(endings, {"来找我的", "明天", "不许悔棋", "留一口"})
 
     def test_no_dangling_local_links(self):
         for page in ROOT.rglob("*.md"):
-            if ".romance-kb" in page.parts:
+            if {".romance-kb", ".writing-kb"}.intersection(page.parts):
                 continue
             for link in re.findall(r"\[[^\]]+\]\(([^)]+)\)", page.read_text(encoding="utf-8")):
                 if "://" not in link:

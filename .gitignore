@@ -2,6 +2,7 @@ __pycache__/
 *.py[cod]
 .venv/
 .romance-kb/
+.writing-kb/
 .env
 .env.*
 .DS_Store
