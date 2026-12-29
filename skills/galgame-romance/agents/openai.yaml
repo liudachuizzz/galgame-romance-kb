@@ -1,6 +1,6 @@
 interface:
   display_name: "心动笔记 · Galgame 恋爱剧本"
-  short_description: "从小说与韩剧写作笔记中选情境，设计恋爱对白、玩家选择和后续回应"
+  short_description: "对读校园小说、韩文剧本和双人访谈，让玩家做过的事影响下一场恋爱戏"
   default_prompt: "用 $galgame-romance 帮我改这段感情戏，保留人物口吻和已发生的选择。"
 
 policy:

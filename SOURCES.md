@@ -2,7 +2,13 @@
 
 [回到总目录](README.md)
 
-本表供想追溯素材的作者使用。每张卡的「材料」只概括有出处的情节。「写法」是编辑解读，「试写」和「回收」另写人物与情境。未通读现代小说全文，未逐集观看剧集或通关下列游戏。仅凭简介也无法判断具体运镜、语气或台词停顿。口述是当事人的个人回忆。
+## 精读卡 G 至 O
+
+[逐篇阅读清单](skills/galgame-romance/references/sources-deep.md)列出英文长篇原文、中文校园连载与短篇、日文校园短篇、韩文剧本、韩国短网剧对白、中文经历和英文双方访谈。长篇记录重点章回。韩文连载取到连续的 76 篇剧本正文，尚无依据断定全剧已完结。《契约同居》取到前两集的教学对白转写。这批材料没有收录下表五部电视剧的整集字幕。
+
+## 基础卡 A 至 F
+
+下表只对应基础卡。材料栏简述有出处的情节，写法属于编辑解读，试写和回收另写人物与情境。部分条目只有出版社导读、分集简介、书评或报道。不能据此声称已经通读相应小说、逐集看剧或通关游戏。只凭简介也无法判断具体运镜、语气或台词停顿。口述是当事人的个人回忆。
 
 | 作品或访谈 | 材料类型 | 本库使用的范围 |
 | --- | --- | --- |
@@ -31,9 +37,9 @@
 - 在 [A06](skills/galgame-romance/references/meeting.md#a06-熟到不用再约) 和 [E01](skills/galgame-romance/references/parting.md#e01-习惯比人慢一步) 中，真实回忆只讲两个人怎样渐渐一起出门。用旧习惯写分手是本库反向推演的创作练习，不能据此推断受访者有过这样的经历。
 - [C01](skills/galgame-romance/references/intimacy.md#c01-他改过一次安慰的方式) 和 [F07](skills/galgame-romance/references/repair.md#f07-把我以前选的那句话还给我) 关注一段前情如何影响下次行动。玩家若作了不同选择，最好让照顾方式也随之改变。
 
-## GitHub 项目取舍
+## 场景模板与相关 GitHub 项目
 
 - [Furioso1234/romance-fanfic-canon](https://github.com/Furioso1234/romance-fanfic-canon) 提供人物与感情线工具。选择其中的[场景模板](https://github.com/Furioso1234/romance-fanfic-canon/blob/main/templates/scene-card.md)改编，增加选项、条件与合流核对。所读模板的 Git blob 为 `5e4f0cb1479134e756f4bbf34b84ad37ac9e4299`，见[原许可](skills/galgame-romance/THIRD_PARTY_LICENSE.txt)。
-- [SparkChase/pure-love-story-skill](https://github.com/SparkChase/pure-love-story-skill) 适合从作品讨论进入原创创作，研究重点包括创作者访谈。本库没有复制其内容。
-- [JodieRuth/GalgameCharacterSkills](https://github.com/JodieRuth/GalgameCharacterSkills) 侧重从现有文本提取单个人物。这里需要按关系变化和玩家经历检索，未引入该工具。
-- [baisama-cloud/dsh-galgame-generator](https://github.com/baisama-cloud/dsh-galgame-generator) 可以从已有脚本生成视觉小说网页。本库只处理编剧阶段，未引入引擎。
+- [SparkChase/pure-love-story-skill](https://github.com/SparkChase/pure-love-story-skill) 适合从作品讨论进入原创创作，研究重点包括创作者访谈。
+- [JodieRuth/GalgameCharacterSkills](https://github.com/JodieRuth/GalgameCharacterSkills) 侧重从现有文本提取单个人物的特征。
+- [baisama-cloud/dsh-galgame-generator](https://github.com/baisama-cloud/dsh-galgame-generator) 可以从已有脚本生成视觉小说网页。
